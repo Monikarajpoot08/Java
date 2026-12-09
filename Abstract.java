@@ -1,6 +1,5 @@
 /*Abstract class includes 
 Abstract methods,Normal methods,Variables,Constructors,Common code*/
-
 abstract class Animal {
     abstract void sound();
 
@@ -17,7 +16,6 @@ class Dog extends Animal {
          System.out.println("Dog eats");
     }
 }
-
 public class Abstract{
     public static void main(String[] args) {
 
