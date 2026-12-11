@@ -4,7 +4,7 @@ class Employee{
     int id;
     String name;
     double salary;
-
+    
     // default constructor
     Employee(){
         id=0;
