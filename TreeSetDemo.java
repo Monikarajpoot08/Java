@@ -1,4 +1,3 @@
-
 import java.util.*;
 
 class TreeSetDemo {
@@ -51,6 +50,7 @@ class TreeSetDemo {
         // pollLast() : removes and returns the last element of the set
          System.out.println(s.pollLast());
         System.out.println(s);
+
 
         // Check empty
         System.out.println("\nIs empty: " + s.isEmpty());
